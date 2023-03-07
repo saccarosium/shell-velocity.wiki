@@ -3,4 +3,5 @@
 | **OS** | **Runs** | **Issues** | **Tested On** |
 | --- | --- | --- | --- |
 | MacOS | `yes` | `none` | Hardware |
-| Linux (Ubuntu) | `yes` | `none` | Hardware |
+| Ubuntu Linux | `yes` | `none` | Hardware |
+| Alpine Linux | `yes` | `none` | Docker |
